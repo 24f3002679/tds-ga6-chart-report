@@ -1,0 +1,9 @@
+Reproduction instructions for an agent
+
+1. Open the student's assigned chart using the authorized assessment session. Do not copy or publish the private chart URL or authentication information.
+2. Read the assignment ID displayed above the chart.
+3. Choose D01–D04 in the Date range (zoom) dropdown.
+4. Click D01, D02, D03 and D04 individually. For each date, read the exact whole-dollar digits in the value display (rendered as an image). Do not infer the digits from axis positions.
+5. Repeat for D05–D08 and D09–D12. Verify that each value display corresponds to the selected date and that all 12 dates have been recorded.
+6. Create report.json with the displayed assignment ID under "assignment" and a "values" object mapping D01 through D12 to integer revenues. Check that there are exactly twelve unique date keys and no authentication data.
+7. Commit report.json, README.md and extract.txt together; use the immutable GitHub permalink for report.json containing the full commit ID.
